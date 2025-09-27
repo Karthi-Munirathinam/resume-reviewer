@@ -1,0 +1,5 @@
+PyPDF2
+dotenv
+pydantic
+langchain-core
+langchain-openai
